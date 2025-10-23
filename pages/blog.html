@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Блог - SportLife</title>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="container">
+        <div class="logo">
+          <a href="../index.html" style="text-decoration: none; color: inherit;"><h1>SportLife</h1></a>
+        </div>
+        <div class="nav-links">
+          <a href="../index.html">Главная</a>
+          <a href="../pages/about.html">О нас</a>
+          <a href="../pages/services.html">Услуги</a>
+          <a href="../pages/memberships.html">Абонементы</a>
+          <a href="../pages/branches.html">Филиалы</a>
+          <a href="#blog">Блог</a>
+          <a href="../pages/contacts.html">Контакты</a>
+          <a href="#login" class="btn-login">Войти</a>
+        </div>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Блог SportLife</h1>
+        <p>Полезные статьи о здоровье, фитнесе и активном образе жизни</p>
+      </div>
+    </section>
+
+    <section class="blog">
+      <div class="container">
+        <div class="blog-filters">
+          <button class="filter-btn active" data-category="all">Все статьи</button>
+          <button class="filter-btn" data-category="health">Здоровье</button>
+          <button class="filter-btn" data-category="fitness">Фитнес</button>
+          <button class="filter-btn" data-category="nutrition">Питание</button>
+          <button class="filter-btn" data-category="motivation">Мотивация</button>
+        </div>
+
+        <div class="blog-grid">
+          <article class="blog-post" data-category="fitness">
+            <img src="../assets/images/blog1.jpg" alt="Тренировки">
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span class="category">Фитнес</span>
+                <span class="date">15 октября 2024</span>
+              </div>
+              <h3>Как правильно составить программу тренировок для начинающих</h3>
+              <p>Начинающим спортсменам важно правильно подойти к составлению тренировочной программы. В этой статье мы расскажем о базовых принципах...</p>
+              <a href="#" class="read-more">Читать далее</a>
+            </div>
+          </article>
+
+          <article class="blog-post" data-category="nutrition">
+            <img src="../assets/images/blog2.jpg" alt="Питание">
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span class="category">Питание</span>
+                <span class="date">12 октября 2024</span>
+              </div>
+              <h3>Белки, жиры, углеводы: как правильно сбалансировать рацион</h3>
+              <p>Правильное питание - основа здорового образа жизни. Узнайте, как правильно распределить макронутриенты в вашем рационе...</p>
+              <a href="#" class="read-more">Читать далее</a>
+            </div>
+          </article>
+
+          <article class="blog-post" data-category="health">
+            <img src="../assets/images/blog3.jpg" alt="Здоровье">
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span class="category">Здоровье</span>
+                <span class="date">10 октября 2024</span>
+              </div>
+              <h3>Почему важно делать разминку перед тренировкой</h3>
+              <p>Разминка - обязательная часть любой тренировки. Она помогает подготовить тело к нагрузке и предотвратить травмы...</p>
+              <a href="#" class="read-more">Читать далее</a>
+            </div>
+          </article>
+
+          <article class="blog-post" data-category="motivation">
+            <img src="../assets/images/blog4.jpg" alt="Мотивация">
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span class="category">Мотивация</span>
+                <span class="date">8 октября 2024</span>
+              </div>
+              <h3>Как не бросить тренировки через месяц</h3>
+              <p>Многие начинающие спортсмены сталкиваются с потерей мотивации. В этой статье мы поделимся советами, как сохранить интерес к тренировкам...</p>
+              <a href="#" class="read-more">Читать далее</a>
+            </div>
+          </article>
+
+          <article class="blog-post" data-category="fitness">
+            <img src="../assets/images/blog5.jpg" alt="Кардио">
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span class="category">Фитнес</span>
+                <span class="date">5 октября 2024</span>
+              </div>
+              <h3>Кардиотренировки: польза и виды упражнений</h3>
+              <p>Кардиотренировки необходимы для поддержания сердечно-сосудистой системы. Узнайте о разных видах кардио и их пользе...</p>
+              <a href="#" class="read-more">Читать далее</a>
+            </div>
+          </article>
+
+          <article class="blog-post" data-category="nutrition">
+            <img src="../assets/images/blog6.jpg" alt="Вода">
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span class="category">Питание</span>
+                <span class="date">3 октября 2024</span>
+              </div>
+              <h3>Сколько воды нужно пить во время тренировок</h3>
+              <p>Вода играет crucial роль в процессе тренировок. Узнайте, как правильно пить воду и избежать обезвоживания...</p>
+              <a href="#" class="read-more">Читать далее</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="pagination">
+          <a href="#" class="page-link active">1</a>
+          <a href="#" class="page-link">2</a>
+          <a href="#" class="page-link">3</a>
+          <a href="#" class="page-link next">Далее</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>SportLife</h3>
+          <p>Фитнес-клуб для активной жизни</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-vk"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-telegram"></i></a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h3>Контакты</h3>
+          <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+          <p><i class="fas fa-envelope"></i> info@sportlife.ru</p>
+          <p><i class="fas fa-map-marker-alt"></i> Москва, ул. Спортивная, 1</p>
+        </div>
+        <div class="footer-section">
+          <h3>Информация</h3>
+          <a href="#">Политика конфиденциальности</a>
+          <a href="#">Пользовательское соглашение</a>
+          <a href="#">Правила клуба</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 SportLife. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/blog.js"></script>
+</body>
+</html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Абонементы - SportLife</title>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="container">
+        <div class="logo">
+          <a href="../index.html" style="text-decoration: none; color: inherit;"><h1>SportLife</h1></a>
+        </div>
+        <div class="nav-links">
+          <a href="../index.html">Главная</a>
+          <a href="../pages/about.html">О нас</a>
+          <a href="../pages/services.html">Услуги</a>
+          <a href="#memberships">Абонементы</a>
+          <a href="../pages/branches.html">Филиалы</a>
+          <a href="../pages/blog.html">Блог</a>
+          <a href="../pages/contacts.html">Контакты</a>
+          <a href="#login" class="btn-login">Войти</a>
+        </div>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Абонементы и цены</h1>
+        <p>Выберите подходящий тариф для ваших целей</p>
+      </div>
+    </section>
+
+    <section class="memberships">
+      <div class="container">
+        <div class="memberships-grid">
+          <!-- 3 месяца -->
+          <div class="membership-card">
+            <div class="membership-header">
+              <h3>Базовый</h3>
+              <div class="price">
+                <span class="amount">2990</span>
+                <span class="period">₽/мес</span>
+              </div>
+              <div class="duration">3 месяца</div>
+            </div>
+            <div class="membership-features">
+              <ul>
+                <li><i class="fas fa-check"></i> Тренажерный зал</li>
+                <li><i class="fas fa-check"></i> Групповые занятия</li>
+                <li><i class="fas fa-check"></i> Раздевалки и душ</li>
+                <li><i class="fas fa-times"></i> Персональный тренер</li>
+                <li><i class="fas fa-times"></i> SPA услуги</li>
+              </ul>
+              <div class="total-price">Итого: 8970 ₽</div>
+            </div>
+            <button onclick="selectMembership('Базовый', 3, 8970)" class="btn-primary">Выбрать</button>
+          </div>
+
+          <div class="membership-card">
+            <div class="membership-header">
+              <h3>Премиум</h3>
+              <div class="price">
+                <span class="amount">4990</span>
+                <span class="period">₽/мес</span>
+              </div>
+              <div class="duration">3 месяца</div>
+            </div>
+            <div class="membership-features">
+              <ul>
+                <li><i class="fas fa-check"></i> Тренажерный зал</li>
+                <li><i class="fas fa-check"></i> Групповые занятия</li>
+                <li><i class="fas fa-check"></i> Раздевалки и душ</li>
+                <li><i class="fas fa-check"></i> 2 персональные тренировки</li>
+                <li><i class="fas fa-check"></i> SPA услуги</li>
+              </ul>
+              <div class="total-price">Итого: 14970 ₽</div>
+            </div>
+            <button onclick="selectMembership('Премиум', 3, 14970)" class="btn-primary">Выбрать</button>
+          </div>
+
+          <div class="membership-card">
+            <div class="membership-header">
+              <h3>Семейный</h3>
+              <div class="price">
+                <span class="amount">6990</span>
+                <span class="period">₽/мес</span>
+              </div>
+              <div class="duration">3 месяца</div>
+            </div>
+            <div class="membership-features">
+              <ul>
+                <li><i class="fas fa-check"></i> Для 2 человек</li>
+                <li><i class="fas fa-check"></i> Тренажерный зал</li>
+                <li><i class="fas fa-check"></i> Групповые занятия</li>
+                <li><i class="fas fa-check"></i> Раздевалки и душ</li>
+                <li><i class="fas fa-check"></i> 1 персональная тренировка</li>
+              </ul>
+              <div class="total-price">Итого: 20970 ₽</div>
+            </div>
+            <button onclick="selectMembership('Семейный', 3, 20970)" class="btn-primary">Выбрать</button>
+          </div>
+
+          <!-- 6 месяцев -->
+          <div class="membership-card">
+            <div class="membership-header">
+              <h3>Базовый</h3>
+              <div class="price">
+                <span class="amount">2790</span>
+                <span class="period">₽/мес</span>
+              </div>
+              <div class="duration">6 месяцев</div>
+            </div>
+            <div class="membership-features">
+              <ul>
+                <li><i class="fas fa-check"></i> Тренажерный зал</li>
+                <li><i class="fas fa-check"></i> Групповые занятия</li>
+                <li><i class="fas fa-check"></i> Раздевалки и душ</li>
+                <li><i class="fas fa-times"></i> Персональный тренер</li>
+                <li><i class="fas fa-times"></i> SPA услуги</li>
+              </ul>
+              <div class="total-price">Итого: 16740 ₽</div>
+            </div>
+            <button onclick="selectMembership('Базовый', 6, 16740)" class="btn-primary">Выбрать</button>
+          </div>
+
+          <div class="membership-card popular">
+            <div class="membership-badge">Популярный</div>
+            <div class="membership-header">
+              <h3>Премиум</h3>
+              <div class="price">
+                <span class="amount">4590</span>
+                <span class="period">₽/мес</span>
+              </div>
+              <div class="duration">6 месяцев</div>
+            </div>
+            <div class="membership-features">
+              <ul>
+                <li><i class="fas fa-check"></i> Тренажерный зал</li>
+                <li><i class="fas fa-check"></i> Групповые занятия</li>
+                <li><i class="fas fa-check"></i> Раздевалки и душ</li>
+                <li><i class="fas fa-check"></i> 2 персональные тренировки</li>
+                <li><i class="fas fa-check"></i> SPA услуги</li>
+              </ul>
+              <div class="total-price">Итого: 27540 ₽</div>
+            </div>
+            <button onclick="selectMembership('Премиум', 6, 27540)" class="btn-primary">Выбрать</button>
+          </div>
+
+          <div class="membership-card">
+            <div class="membership-header">
+              <h3>Семейный</h3>
+              <div class="price">
+                <span class="amount">6490</span>
+                <span class="period">₽/мес</span>
+              </div>
+              <div class="duration">6 месяцев</div>
+            </div>
+            <div class="membership-features">
+              <ul>
+                <li><i class="fas fa-check"></i> Для 2 человек</li>
+                <li><i class="fas fa-check"></i> Тренажерный зал</li>
+                <li><i class="fas fa-check"></i> Групповые занятия</li>
+                <li><i class="fas fa-check"></i> Раздевалки и душ</li>
+                <li><i class="fas fa-check"></i> 1 персональная тренировка</li>
+              </ul>
+              <div class="total-price">Итого: 38940 ₽</div>
+            </div>
+            <button onclick="selectMembership('Семейный', 6, 38940)" class="btn-primary">Выбрать</button>
+          </div>
+
+          <!-- 12 месяцев -->
+          <div class="membership-card">
+            <div class="membership-header">
+              <h3>Базовый</h3>
+              <div class="price">
+                <span class="amount">2490</span>
+                <span class="period">₽/мес</span>
+              </div>
+              <div class="duration">12 месяцев</div>
+            </div>
+            <div class="membership-features">
+              <ul>
+                <li><i class="fas fa-check"></i> Тренажерный зал</li>
+                <li><i class="fas fa-check"></i> Групповые занятия</li>
+                <li><i class="fas fa-check"></i> Раздевалки и душ</li>
+                <li><i class="fas fa-times"></i> Персональный тренер</li>
+                <li><i class="fas fa-times"></i> SPA услуги</li>
+              </ul>
+              <div class="total-price">Итого: 29880 ₽</div>
+            </div>
+            <button onclick="selectMembership('Базовый', 12, 29880)" class="btn-primary">Выбрать</button>
+          </div>
+
+          <div class="membership-card">
+            <div class="membership-header">
+              <h3>Премиум</h3>
+              <div class="price">
+                <span class="amount">3990</span>
+                <span class="period">₽/мес</span>
+              </div>
+              <div class="duration">12 месяцев</div>
+            </div>
+            <div class="membership-features">
+              <ul>
+                <li><i class="fas fa-check"></i> Тренажерный зал</li>
+                <li><i class="fas fa-check"></i> Групповые занятия</li>
+                <li><i class="fas fa-check"></i> Раздевалки и душ</li>
+                <li><i class="fas fa-check"></i> 2 персональные тренировки</li>
+                <li><i class="fas fa-check"></i> SPA услуги</li>
+              </ul>
+              <div class="total-price">Итого: 47880 ₽</div>
+            </div>
+            <button onclick="selectMembership('Премиум', 12, 47880)" class="btn-primary">Выбрать</button>
+          </div>
+
+          <div class="membership-card">
+            <div class="membership-header">
+              <h3>Семейный</h3>
+              <div class="price">
+                <span class="amount">5990</span>
+                <span class="period">₽/мес</span>
+              </div>
+              <div class="duration">12 месяцев</div>
+            </div>
+            <div class="membership-features">
+              <ul>
+                <li><i class="fas fa-check"></i> Для 2 человек</li>
+                <li><i class="fas fa-check"></i> Тренажерный зал</li>
+                <li><i class="fas fa-check"></i> Групповые занятия</li>
+                <li><i class="fas fa-check"></i> Раздевалки и душ</li>
+                <li><i class="fas fa-check"></i> 1 персональная тренировка</li>
+              </ul>
+              <div class="total-price">Итого: 71880 ₽</div>
+            </div>
+            <button onclick="selectMembership('Семейный', 12, 71880)" class="btn-primary">Выбрать</button>
+          </div>
+        </div>
+
+        <div class="additional-info">
+          <h2>Дополнительная информация</h2>
+          <div class="info-grid">
+            <div class="info-card">
+              <h3>Заморозка абонемента</h3>
+              <p>Возможность приостановить абонемент на срок до 3 месяцев в году</p>
+            </div>
+            <div class="info-card">
+              <h3>Гостевой визит</h3>
+              <p>Приведи друга и получи скидку на его первое посещение</p>
+            </div>
+            <div class="info-card">
+              <h3>Онлайн-бронирование</h3>
+              <p>Запись на групповые занятия через личный кабинет</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>SportLife</h3>
+          <p>Фитнес-клуб для активной жизни</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-vk"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-telegram"></i></a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h3>Контакты</h3>
+          <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+          <p><i class="fas fa-envelope"></i> info@sportlife.ru</p>
+          <p><i class="fas fa-map-marker-alt"></i> Москва, ул. Спортивная, 1</p>
+        </div>
+        <div class="footer-section">
+          <h3>Информация</h3>
+          <a href="#">Политика конфиденциальности</a>
+          <a href="#">Пользовательское соглашение</a>
+          <a href="#">Правила клуба</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 SportLife. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

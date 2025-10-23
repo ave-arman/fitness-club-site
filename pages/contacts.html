@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты - SportLife</title>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="container">
+        <div class="logo">
+          <a href="../index.html" style="text-decoration: none; color: inherit;"><h1>SportLife</h1></a>
+        </div>
+        <div class="nav-links">
+          <a href="../index.html">Главная</a>
+          <a href="../pages/about.html">О нас</a>
+          <a href="../pages/services.html">Услуги</a>
+          <a href="../pages/memberships.html">Абонементы</a>
+          <a href="../pages/branches.html">Филиалы</a>
+          <a href="../pages/blog.html">Блог</a>
+          <a href="#contacts">Контакты</a>
+          <a href="#login" class="btn-login">Войти</a>
+        </div>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Контакты</h1>
+        <p>Свяжитесь с нами любым удобным способом</p>
+      </div>
+    </section>
+
+    <section class="contacts">
+      <div class="container">
+        <div class="contacts-grid">
+          <div class="contact-info">
+            <h2>Свяжитесь с нами</h2>
+            <div class="contact-details">
+              <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <div>
+                  <h3>Телефон</h3>
+                  <p>+7 (495) 123-45-67</p>
+                  <p>+7 (495) 123-45-68 (для филиалов)</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <div>
+                  <h3>Email</h3>
+                  <p>info@sportlife.ru</p>
+                  <p>support@sportlife.ru</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                  <h3>Адрес головного офиса</h3>
+                  <p>Москва, ул. Спортивная, 1</p>
+                  <p>БЦ "Спорт Тауэр", офис 501</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-clock"></i>
+                <div>
+                  <h3>Режим работы</h3>
+                  <p>Пн-Пт: 9:00 - 18:00</p>
+                  <p>Сб-Вс: 10:00 - 16:00</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-media">
+              <h3>Мы в социальных сетях</h3>
+              <div class="social-links">
+                <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form">
+            <h2>Напишите нам</h2>
+            <form id="contactForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Имя *</label>
+                  <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                  <label for="phone">Телефон *</label>
+                  <input type="tel" id="phone" name="phone" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+              <div class="form-group">
+                <label for="service">Услуга</label>
+                <select id="service" name="service">
+                  <option value="">Выберите услугу</option>
+                  <option value="membership">Абонемент</option>
+                  <option value="personal">Персональный тренер</option>
+                  <option value="group">Групповые занятия</option>
+                  <option value="spa">SPA услуги</option>
+                  <option value="other">Другое</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Сообщение *</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+              </div>
+              <button type="submit" class="btn-primary">Отправить</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="map-section">
+          <h2>Как нас найти</h2>
+          <div id="map-placeholder">
+            <p>Интерактивная карта</p>
+            <p>Здесь будет встроена карта с маршрутом до нашего офиса</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>SportLife</h3>
+          <p>Фитнес-клуб для активной жизни</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-vk"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-telegram"></i></a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h3>Контакты</h3>
+          <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+          <p><i class="fas fa-envelope"></i> info@sportlife.ru</p>
+          <p><i class="fas fa-map-marker-alt"></i> Москва, ул. Спортивная, 1</p>
+        </div>
+        <div class="footer-section">
+          <h3>Информация</h3>
+          <a href="#">Политика конфиденциальности</a>
+          <a href="#">Пользовательское соглашение</a>
+          <a href="#">Правила клуба</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 SportLife. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/contacts.js"></script>
+</body>
+</html>

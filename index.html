@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SportLife - Фитнес-клуб для активной жизни</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="container">
+        <div class="logo">
+          <h1>SportLife</h1>
+        </div>
+        <div class="nav-links">
+          <a href="#home">Главная</a>
+          <a href="#about">О нас</a>
+          <a href="#services">Услуги</a>
+          <a href="#trainers">Тренеры</a>
+          <a href="#schedule">Расписание</a>
+          <a href="pages/memberships.html">Абонементы</a>
+          <a href="#promotions">Акции</a>
+          <a href="#branches">Филиалы</a>
+          <a href="#blog">Блог</a>
+          <a href="#contacts">Контакты</a>
+          <button class="btn-login" onclick="showLoginModal()">Войти</button>
+        </div>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-slider">
+        <div class="slide active">
+          <div class="hero-content">
+            <h2>Твой путь к лучшей версии себя начинается здесь</h2>
+            <p>Современные тренажеры, профессиональные тренеры, гибкие абонементы</p>
+            <div class="hero-buttons">
+              <a href="#memberships" class="btn-primary">Записаться</a>
+              <a href="#about" class="btn-secondary">Узнать больше</a>
+            </div>
+          </div>
+          <div class="hero-image">
+            <img src="assets/images/hero-gym.jpg" alt="Фитнес зал">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="advantages" class="advantages">
+      <div class="container">
+        <h2>Почему выбирают нас</h2>
+        <div class="advantages-grid">
+          <div class="advantage-card">
+            <i class="fas fa-dumbbell"></i>
+            <h3>Современные тренажеры</h3>
+            <p>Новейшее оборудование от ведущих мировых производителей</p>
+          </div>
+          <div class="advantage-card">
+            <i class="fas fa-user-tie"></i>
+            <h3>Профессиональные тренеры</h3>
+            <p>Опытные специалисты с индивидуальным подходом к каждому</p>
+          </div>
+          <div class="advantage-card">
+            <i class="fas fa-clock"></i>
+            <h3>Гибкие абонементы</h3>
+            <p>Выберите подходящий тариф для любых целей и бюджета</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="promotions" class="promotions">
+      <div class="container">
+        <h2>Акции и предложения</h2>
+        <div class="promotions-grid">
+          <div class="promotion-card">
+            <img src="assets/images/promo1.jpg" alt="Акция">
+            <div class="promotion-content">
+              <h3>Скидка 20% на первый месяц</h3>
+              <p>Для новых клиентов при покупке годового абонемента</p>
+              <a href="#memberships" class="btn-primary">Подробнее</a>
+            </div>
+          </div>
+          <div class="promotion-card">
+            <img src="assets/images/promo2.jpg" alt="Акция">
+            <div class="promotion-content">
+              <h3>Персональная тренировка в подарок</h3>
+              <p>Приведи друга и получи бесплатное занятие</p>
+              <a href="#memberships" class="btn-primary">Подробнее</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="trainers" class="team">
+      <div class="container">
+        <h2>Наши тренеры</h2>
+        <div class="team-grid">
+          <div class="team-member">
+            <img src="assets/images/trainer1.jpg" alt="Тренер">
+            <h3>Алексей Иванов</h3>
+            <p>Персональный тренер, мастер спорта</p>
+          </div>
+          <div class="team-member">
+            <img src="assets/images/trainer2.jpg" alt="Тренер">
+            <h3>Мария Петрова</h3>
+            <p>Инструктор групповых программ</p>
+          </div>
+          <div class="team-member">
+            <img src="assets/images/trainer3.jpg" alt="Тренер">
+            <h3>Дмитрий Сидоров</h3>
+            <p>Специалист по питанию</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="schedule" class="services-catalog">
+      <div class="container">
+        <h2>Расписание занятий</h2>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-content">
+              <h3>Йога</h3>
+              <p>Понедельник, Среда, Пятница 9:00-10:30</p>
+              <p>Воскресенье 11:00-12:30</p>
+            </div>
+          </div>
+          <div class="service-card">
+            <div class="service-content">
+              <h3>Пилатес</h3>
+              <p>Вторник, Четверг 18:00-19:30</p>
+              <p>Суббота 10:00-11:30</p>
+            </div>
+          </div>
+          <div class="service-card">
+            <div class="service-content">
+              <h3>Кроссфит</h3>
+              <p>Понедельник, Среда, Пятница 19:00-20:30</p>
+              <p>Воскресенье 14:00-15:30</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+      <div class="container">
+        <h2>Отзывы наших клиентов</h2>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <p>"Отличный клуб! Профессиональные тренеры, чистота, современное оборудование. Рекомендую всем!"</p>
+              <div class="testimonial-author">
+                <img src="assets/images/avatar1.jpg" alt="Клиент">
+                <div>
+                  <h4>Анна С.</h4>
+                  <span>Клиент с 2022 года</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <p>"Занимаюсь здесь уже год. Результаты потрясающие! Спасибо команде SportLife за мотивацию."</p>
+              <div class="testimonial-author">
+                <img src="assets/images/avatar2.jpg" alt="Клиент">
+                <div>
+                  <h4>Михаил К.</h4>
+                  <span>Клиент с 2023 года</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>SportLife</h3>
+          <p>Фитнес-клуб для активной жизни</p>
+          <div class="social-links">
+            <a href="https://vk.com" target="_blank"><i class="fab fa-vk"></i></a>
+            <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://telegram.org" target="_blank"><i class="fab fa-telegram"></i></a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h3>Контакты</h3>
+          <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+          <p><i class="fas fa-envelope"></i> info@sportlife.ru</p>
+          <p><i class="fas fa-map-marker-alt"></i> Москва, ул. Спортивная, 1</p>
+        </div>
+        <div class="footer-section">
+          <h3>Информация</h3>
+          <a href="pages/privacy.html">Политика конфиденциальности</a>
+          <a href="pages/terms.html">Пользовательское соглашение</a>
+          <a href="pages/rules.html">Правила клуба</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 SportLife. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
